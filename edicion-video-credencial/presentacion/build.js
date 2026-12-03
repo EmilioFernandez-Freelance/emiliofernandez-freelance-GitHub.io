@@ -90,8 +90,9 @@ async function icon(name, color, size = 512) {
   T(s, "¿O se dañó?", { x: px(805), y: px(615), w: px(700), h: px(80), fontSize: pt(52), bold: true, color: C.accent3 });
   s.addText("Repónla en 3 pasos", { shape: pres.shapes.ROUNDED_RECTANGLE, rectRadius: 0.25, x: px(805), y: px(722), w: px(520), h: px(96),
     fill: { color: C.accent1 }, line: { type: "none" }, fontSize: pt(46), bold: true, color: C.text1, align: "center", valign: "middle", margin: 0, objectName: "Llamado" });
-  T(s, "PRESENTAN", { x: px(805), y: px(870), w: px(900), h: px(40), fontSize: pt(28), bold: true, color: C.accent1, charSpacing: 1 });
-  T(s, "Briana  ·  David Emilio Fernández Carrillo", { x: px(805), y: px(912), w: px(1000), h: px(56), fontSize: pt(40), bold: true, color: C.background1 });
+  T(s, "PRESENTAN", { x: px(805), y: px(850), w: px(900), h: px(40), fontSize: pt(28), bold: true, color: C.accent1, charSpacing: 1 });
+  T(s, [{ text: "Briana Valentina Sánchez Romero", options: { breakLine: true } }, { text: "David Emilio Fernández Carrillo" }],
+    { x: px(805), y: px(895), w: px(1000), h: px(110), fontSize: pt(38), bold: true, color: C.background1, lineSpacingMultiple: 1.05 });
   s.addNotes("¿Perdiste tu credencial o ya no sirve? Tranquilo. Reponerla es más fácil de lo que crees y aquí te lo explicamos en tres pasos.");
 
   // 2 · Antes de empezar
