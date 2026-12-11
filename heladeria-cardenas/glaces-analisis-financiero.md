@@ -1,54 +1,25 @@
 # Glaces Yogurt: costos, precios, rentabilidad y punto de equilibrio
 
-> Montos en MXN, por mes. **Versión 2:** usa el rendimiento real de la mezcla y no incluye nómina, porque el negocio lo atiende la familia. Lo marcado con ⚠️ sigue siendo supuesto: falta confirmar las onzas de cada tamaño y las ventas reales.
+> Montos en MXN, por mes. **Versión 3:** usa las porciones confirmadas (Cono = Mini = 4 oz · Clásico 6 oz · Maxi 8 oz · Mega 12 oz), el rendimiento real de la mezcla y nómina en $0 (atiende la familia). Lo único que sigue siendo supuesto (⚠️) es **qué tamaños se venderán más**, porque todavía no hay ventas.
 
 ---
 
 ## 0. Datos y supuestos
 
-### Datos reales
-
 | Concepto | Dato |
 |---|---|
-| Mezcla al mes: base $2,040 + yogurt griego $200 + agua $160 + saborizante $150 | **$2,550** |
-| Rendimiento | **12 bolsas × (4 L + 1 L de yogurt) = 60 L de mezcla** |
-| Helados por bolsa | **~40 tamaño Mini**, es decir **480 Minis al mes** |
-| Porción de un Mini | 5,000 ml ÷ 40 = **125 ml (~4.2 oz)** |
-| **Costo de mezcla por Mini** | $2,550 ÷ 480 = **$5.31** |
-| Toppings | $900 al mes |
-| Renta + luz ($2,500 bimestrales ÷ 2) | $3,000 + $1,250 = **$4,250 al mes** de gastos fijos |
-| Nómina | **$0** (atiende la familia) |
-| Ventas actuales | Todavía no hay; el negocio está arrancando |
+| Mezcla al mes: base $2,040 + yogurt $200 + agua $160 + saborizante $150 | **$2,550** |
+| Rendimiento | 12 bolsas × 5 L = **60 L**, unos **480 helados de 4 oz** |
+| **Costo de mezcla por cada 4 oz** | **$5.31** (Clásico ×1.5 · Maxi ×2 · Mega ×3) |
+| Toppings (2 incluidos en todos) | $900 al mes, repartidos según el tamaño: 4 oz 0.8 · Clásico 1 · Maxi 1.2 · Mega 1.5 porciones |
+| Cuchara y servilleta | $0.40 por vaso · $0.10 por cono (supuesto) |
+| Gastos fijos: renta $3,000 + luz $1,250 | **$4,250** · nómina $0 |
+| ⚠️ Qué tamaños se venden más | Cono 31% · Mini 25% · Clásico 22% · Maxi 14% · Mega 8% |
+| Capacidad de las 12 bolsas con esa combinación | **~338 helados al mes**: Cono 104 · Mini 83 · Clásico 76 · Maxi 48 · Mega 28 |
 
-| Envase | Costo por pieza |
-|---|---|
-| Cono | $1.94 |
-| Vaso 4 oz (Mini) | $1.52 |
-| Vaso 6 oz unicel (Clásico) | $0.70 |
-| Vaso 6 oz papel (Maxi) | $1.52 |
-| Vaso 12 oz (Mega) | $1.70 |
-
-> ⚠️ **Revisar el yogurt:** si cada bolsa lleva 1 L de yogurt, las 12 bolsas necesitan **12 L**, pero se compran 8 L ($200). Si en realidad se usan 12 L ($300), el costo de mezcla sube a $5.52 por Mini (+$0.21). El impacto es pequeño, pero conviene confirmarlo.
-
-### Supuestos ⚠️ (pendientes de confirmar)
-
-| Supuesto | Valor usado |
-|---|---|
-| **Tamaño de cada producto, medido en "Minis"** (mientras llegan las onzas) | Cono 0.75 · Mini 1 · Clásico 1.5 · Maxi 2 · Mega 3 |
-| **Qué tamaños se venden más** | Cono 31% · Mini 25% · Clásico 22% · Maxi 14% · Mega 8% |
-| Toppings repartidos según el tamaño | Cono 0.6 · Mini 0.8 · Clásico 1 · Maxi 1.2 · Mega 1.5 porciones |
-| Cuchara y servilleta | $0.40 por vaso · $0.10 por cono |
-| Toppings extra ($10) | No se incluyen; son ganancia adicional |
-
-### Capacidad de las 12 bolsas
-
-480 Minis equivalen, con esa combinación de tamaños, a unos **358 helados al mes**:
-
-| Cono | Mini | Clásico | Maxi | Mega |
-|---|---|---|---|---|
-| 110 | 88 | 80 | 51 | 29 |
-
-**Ese es el máximo que se puede vender con 12 bolsas.** Para vender más, hay que comprar más bolsas.
+> ⚠️ **Por revisar:**
+> - **Maxi:** son 8 oz de producto en un vaso de papel de 6 oz. Si compran vaso de 8 oz, cambia el costo del envase.
+> - **Yogurt:** 12 bolsas × 1 L son 12 L, pero se compran 8 L. Si son 12 L, la mezcla sube $0.21 por cada 4 oz.
 
 ---
 
@@ -56,25 +27,25 @@
 
 | Tamaño | Envase | Mezcla | Toppings | Cuchara y servilleta | **Costo total** |
 |---|---|---|---|---|---|
-| Cono | $1.94 | $3.98 | $1.68 | $0.10 | **$7.71** |
-| Mini | $1.52 | $5.31 | $2.24 | $0.40 | **$9.47** |
-| Clásico | $0.70 | $7.97 | $2.80 | $0.40 | **$11.87** |
-| Maxi | $1.52 | $10.62 | $3.36 | $0.40 | **$15.91** |
-| Mega | $1.70 | $15.94 | $4.20 | $0.40 | **$22.24** |
+| Cono (4 oz) | $1.94 | $5.31 | $2.22 | $0.10 | **$9.58** |
+| Mini (4 oz) | $1.52 | $5.31 | $2.22 | $0.40 | **$9.45** |
+| Clásico (6 oz) | $0.70 | $7.97 | $2.77 | $0.40 | **$11.84** |
+| Maxi (8 oz) | $1.52 | $10.62 | $3.33 | $0.40 | **$15.87** |
+| Mega (12 oz) | $1.70 | $15.94 | $4.16 | $0.40 | **$22.20** |
 
 ---
 
 ## 2. Ganancia por helado con los precios actuales
 
-| Tamaño | Precio | Costo | **Ganancia** | **Margen** | % de costo |
-|---|---|---|---|---|---|
-| Cono | $25 | $7.71 | **$17.29** | 69.2% | 30.8% |
-| Mini | $35 | $9.47 | **$25.53** | 72.9% | 27.1% |
-| Clásico | $45 | $11.87 | **$33.13** | 73.6% | 26.4% |
-| Maxi | $60 | $15.91 | **$44.09** | 73.5% | 26.5% |
-| Mega | $70 | $22.24 | **$47.76** | 68.2% | 31.8% |
+| Tamaño | Precio | Costo | **Ganancia** | **Margen** |
+|---|---|---|---|---|
+| Cono | $25 | $9.58 | **$15.42** | **61.7%** ⚠️ |
+| Mini | $35 | $9.45 | **$25.55** | 73.0% |
+| Clásico | $45 | $11.84 | **$33.16** | 73.7% |
+| Maxi | $60 | $15.87 | **$44.13** | 73.5% |
+| Mega | $70 | $22.20 | **$47.80** | 68.3% |
 
-Están en el rango sano para una heladería (costo de insumos entre 25% y 35% del precio). Los más justos son el **Cono** (el cono cuesta $1.94) y el **Mega** (sale barato por la cantidad que lleva).
+> **El Cono a $25 es el problema:** ahora lleva lo mismo que el Mini (4 oz), cuesta un poco más por el cono y se vende **$10 más barato**. Cada cliente que elige Cono en lugar de Mini deja $10 menos, y el Cono le "roba" ventas al Mini.
 
 ---
 
@@ -82,89 +53,83 @@ Están en el rango sano para una heladería (costo de insumos entre 25% y 35% de
 
 | Tamaño | Actual | **Recomendado** | Ganancia | Margen |
 |---|---|---|---|---|
-| Cono | $25 | **$29** | $21.29 | 73.4% |
-| Mini | $35 | **$39** | $29.53 | 75.7% |
-| Clásico | $45 | **$49** | $37.13 | 75.8% |
-| Maxi | $60 | **$65** | $49.09 | 75.5% |
-| Mega | $70 | **$79** | $56.76 | 71.8% |
+| Cono (4 oz) | $25 | **$39** | $29.42 | 75.4% |
+| Mini (4 oz) | $35 | **$39** | $29.55 | 75.8% |
+| Clásico (6 oz) | $45 | **$49** | $37.16 | 75.8% |
+| Maxi (8 oz) | $60 | **$65** | $49.13 | 75.6% |
+| Mega (12 oz) | $70 | **$79** | $56.80 | 71.9% |
 
 **Criterio:**
-- **Terminar en 9:** se percibe "debajo de $30, $40, $50".
-- **Escalera de valor:** el precio por porción baja conforme crece el tamaño, para que convenga pedir el más grande.
-- **Margen:** queda entre 72% y 76%, con espacio para promociones.
+- **Misma porción, mismo precio:** el Cono y el Mini se venden igual y el cliente solo elige "¿en cono o en vaso?". Así el menú queda más simple: 4 tamaños, no 5.
+- **Terminar en 9:** se percibe "debajo de $40, $50, $80".
+- **Escalera de valor:** el precio por onza baja conforme crece el tamaño (4 oz $9.75 · 6 oz $8.17 · 8 oz $8.12 · 12 oz $6.58), para que convenga pedir el más grande.
+- **Margen:** queda entre 72% y 76%, con espacio para un 2x1 o una tarjeta de lealtad sin perder.
 - **Posicionamiento:** se mantienen muy por debajo de Nutrisa ($89–95 por un cono en Villahermosa).
-- **Gancho:** se puede dejar el Cono en $25 como producto de entrada.
-- **Maxi:** conviene servirlo en un vaso de 8 oz para diferenciarlo del Clásico, que hoy usa el mismo vaso de 6 oz.
+- **Si quieren un producto gancho barato,** que sea un **"Conito" más chico** (por ejemplo, 2.5–3 oz a $25), no el cono de 4 oz.
 
 ---
 
-## 4. Resumen financiero mensual: vendiendo las 12 bolsas completas (358 helados)
+## 4. Resumen financiero mensual: vendiendo las 12 bolsas completas (~338 helados)
 
 | Concepto | Actual | Recomendado |
 |---|---|---|
-| **Ingresos** | **$14,528** | **$16,156** |
-| Costo variable (insumos y empaques) | $4,090 | $4,090 |
+| **Ingresos** | **$13,744** | **$16,320** |
+| Costo variable (insumos y empaques) | $4,055 | $4,055 |
 | Costo fijo (renta y luz) | $4,250 | $4,250 |
-| **Costo total** | $8,340 | $8,340 |
-| **Utilidad bruta** | $10,438 (71.8%) | $12,066 (74.7%) |
-| **Utilidad neta para la familia** | **$6,188 (42.6%)** | **$7,816 (48.4%)** |
-| Ticket promedio | $40.61 | $45.16 |
+| **Costo total** | $8,305 | $8,305 |
+| **Utilidad bruta** | $9,689 (70.5%) | $12,265 (75.2%) |
+| **Utilidad neta para la familia** | **$5,439 (39.6%)** | **$8,015 (49.1%)** |
+| Ticket promedio | $40.61 | $48.22 |
 
-**Lectura:** con 12 bolsas al mes, **lo máximo que puede ganar la familia es unos $6,200** (o $7,800 con los precios recomendados). Para ganar más, hay que vender más y comprar más bolsas.
+Con las mismas 12 bolsas, los precios recomendados dejan **+$2,576 al mes (+47%)**.
 
 ---
 
 ## 5. Punto de equilibrio
 
-### a) Lo que más importa ahora, sin ventas: venta mínima para no perder dinero
+### a) Venta mínima para no perder dinero (comprando las 12 bolsas al mes)
 
-Hoy se gastan cada mes **$7,700 aunque no se venda nada**: renta $3,000 + luz $1,250 + mezcla $2,550 + toppings $900. A eso se suman los envases que se usen.
+Cada mes se gastan **$7,700** aunque no se venda: renta $3,000 + luz $1,250 + mezcla $2,550 + toppings $900. A eso se suman los envases que se usen.
 
 | | Precios actuales | Precios recomendados |
 |---|---|---|
-| Helados al mes | **198** | **178** |
-| Venta al mes | **$8,055** | **$8,018** |
-| **Al día (26 días abiertos)** | **~8 helados · $310** | **~7 helados · $308** |
+| Helados al mes | 198 | 166 |
+| Venta al mes | $8,055 | $7,997 |
+| **Al día (26 días abiertos)** | **~8 helados · $310** | **~6–7 helados · $308** |
 
-> **Meta diaria mínima: unos $310 en ventas.** Por debajo de eso, el negocio pone dinero de la bolsa de la familia.
-
-### b) Punto de equilibrio contable (los insumos se compran conforme se vende)
+### b) Punto de equilibrio contable (comprando insumos conforme se vende)
 
 **Si se vendiera un solo tamaño:**
 
 | Tamaño | Actual: unidades | Actual: ventas $ | Recomendado: unidades | Recomendado: ventas $ |
 |---|---|---|---|---|
-| Cono | 246 | $6,145 | 200 | $5,789 |
-| Mini | 166 | $5,827 | 144 | $5,614 |
-| Clásico | 128 | $5,773 | 114 | $5,609 |
-| Maxi | 96 | $5,783 | 87 | $5,627 |
-| Mega | 89 | $6,229 | 75 | $5,915 |
+| Cono | 276 | $6,888 | 144 | $5,633 |
+| Mini | 166 | $5,822 | 144 | $5,609 |
+| Clásico | 128 | $5,768 | 114 | $5,604 |
+| Maxi | 96 | $5,779 | 87 | $5,623 |
+| Mega | 89 | $6,223 | 75 | $5,911 |
 
 **Con la combinación de tamaños supuesta:**
 
 | Concepto | Actual | Recomendado |
 |---|---|---|
-| Ganancia promedio por helado | $29.18 | $33.73 |
-| **Punto de equilibrio** | **146 helados ($5,915), ~6 al día** | **126 helados ($5,691), ~5 al día** |
-| Reparto por tamaño | Cono 45 · Mini 36 · Clásico 33 · Maxi 21 · Mega 12 | Cono 39 · Mini 31 · Clásico 28 · Maxi 18 · Mega 10 |
+| Ganancia promedio por helado | $28.63 | $36.24 |
+| **Punto de equilibrio** | **148 helados ($6,029), ~6 al día ($232)** | **117 helados ($5,655), ~4–5 al día ($218)** |
+| Reparto por tamaño | Cono 45 · Mini 36 · Clásico 33 · Maxi 21 · Mega 12 | Cono 36 · Mini 29 · Clásico 26 · Maxi 17 · Mega 10 |
 
 ### c) Metas de ganancia para la familia
 
 | Ganancia mensual deseada | Precios actuales | Precios recomendados |
 |---|---|---|
-| $5,000 | 317 helados · **~12 al día** · $12,874 al mes · 10.6 bolsas | 274 helados · **~10.5 al día** · $12,385 al mes · 9.2 bolsas |
-| $10,000 | 488 helados · **~19 al día** · $19,834 al mes · 16.4 bolsas | 422 helados · **~16 al día** · $19,080 al mes · 14.2 bolsas |
-| $15,000 | 660 helados · **~25 al día** · $26,793 al mes · 22.1 bolsas | 571 helados · **~22 al día** · $25,775 al mes · 19.1 bolsas |
+| $5,000 | 323 helados · **~12 al día** · $13,122 al mes · 11.5 bolsas | 255 helados · **~10 al día** · $12,309 al mes · 9.1 bolsas |
+| $10,000 | 498 helados · **~19 al día** · $20,215 al mes · 17.6 bolsas | 393 helados · **~15 al día** · $18,962 al mes · 13.9 bolsas |
+| $15,000 | 672 helados · **~26 al día** · $27,307 al mes · 23.8 bolsas | 531 helados · **~20 al día** · $25,615 al mes · 18.8 bolsas |
 
 ---
 
-## Recomendaciones de compra y control
+## Recomendaciones
 
-1. **No compren las 12 bolsas de golpe mientras no haya ventas.** Compren por semana (3 bolsas) para no perder yogurt ni toppings por caducidad. Con eso, la venta mínima para no perder baja de $310 a unos $230 al día.
-2. **Anoten cada venta por tamaño, más los toppings extra.** Con 2 semanas de registro se sabe la combinación real de tamaños y estas metas quedan exactas.
-3. **Midan con la misma porción siempre.** Si un Mini sale con más de 125 ml, ya no rinden 40 por bolsa y el costo sube.
-
-## Pendiente para la versión final
-
-- **Onzas o mililitros reales** de Cono, Clásico, Maxi y Mega.
-- Confirmar los **litros de yogurt** por mes (¿8 o 12?).
+1. **Igualar el precio del Cono al del Mini** (o, como mínimo, subir el Cono a $35 desde ya).
+2. **Comprar por semana (3 bolsas)** mientras arrancan las ventas: la venta mínima para no perder baja de ~$310 a ~$220–230 al día y no se echan a perder insumos.
+3. **Medir siempre la misma porción** (4, 6, 8 y 12 oz). Si se sirve de más, la bolsa ya no rinde 40 helados.
+4. **Anotar cada venta por tamaño y los toppings extra.** Con 2 semanas de datos reemplazamos el supuesto de qué tamaños se venden más y las metas quedan exactas.
