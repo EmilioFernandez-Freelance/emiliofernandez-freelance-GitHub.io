@@ -8,7 +8,7 @@
 
 | Concepto | Dato |
 |---|---|
-| Mezcla al mes: base $2,040 + yogurt $200 + agua $160 + saborizante $150 | **$2,550** |
+| Mezcla al mes: base $2,040 + yogurt griego casero (hecho en casa) $200 + agua $160 + saborizante $150 | **$2,550** |
 | Rendimiento | 12 bolsas × 5 L = **60 L**, unos **480 helados de 4 oz** |
 | **Costo de mezcla por cada 4 oz** | **$5.31** (Clásico ×1.5 · Maxi ×2 · Mega ×3) |
 | Toppings (2 incluidos en todos) | $900 al mes, repartidos según el tamaño: 4 oz 0.8 · Clásico 1 · Maxi 1.2 · Mega 1.5 porciones |
@@ -19,7 +19,7 @@
 
 > ⚠️ **Por revisar:**
 > - **Maxi:** son 8 oz de producto en un vaso de papel de 6 oz. Si compran vaso de 8 oz, cambia el costo del envase.
-> - **Yogurt:** 12 bolsas × 1 L son 12 L, pero se compran 8 L. Si son 12 L, la mezcla sube $0.21 por cada 4 oz.
+> - **Yogurt:** es **yogurt griego casero hecho por la familia**; por eso cuesta tan poco ($200 al mes). Cada bolsa da 4 L de helado y con 1 L de yogurt se convierte en 5 L de helado sabor yogurt. Se toma $200 como el costo de todo el yogurt del mes. Si para las 12 bolsas (12 L) hay que hacer más tandas, cada litro extra cuesta unos $25 y la mezcla sube a lo mucho $0.21 por cada 4 oz.
 
 ---
 
